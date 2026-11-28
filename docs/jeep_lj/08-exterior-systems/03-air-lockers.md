@@ -44,7 +44,7 @@ ARB air-operated locking differentials for the front Dana 60 and rear Sterling
     RD166 is the 4.56-and-up carrier. The Revolution 5.13 gear must be standard
     thickness. Do not order D60-513RT (thick) or the REV-F350-513-K package.
 
-Rear RD140 fitment with the 10.25" gear in the 10.5 housing: {{ tbd(300) }}.
+Rear RD140 fitment with the 10.25" gear in the 10.5 housing: confirmed by the owner, 2026-11-27. RD140 ordered from ARB the same day.
 
 ## Wiring
 
