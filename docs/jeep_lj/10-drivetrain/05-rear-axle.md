@@ -54,14 +54,14 @@ tags:
     (not 35-2046A, which is for a factory 10.5 gear).[^gearset] Add
     approximately 0.120" to the pinion depth stack as a starting point, then
     adjust. A solid crush sleeve spacer works without modification despite not
-    being listed for the 10.5.[^owner-notes] RD140 fitment with this gear:
-    {{ tbd(300) }}.
+    being listed for the 10.5.[^owner-notes] RD140 fitment with this gear is
+    confirmed.[^rd140-fit]
 
 ## Differential
 
 | Specification | Value |
 | :------------ | :---- |
-| Locker | ARB RD140 Air Locker[^rd140] |
+| Locker | ARB RD140 Air Locker[^rd140] — **ordered** 2026-11-27 |
 | Spline | 35 |
 | Ratio Coverage | All ratios (no carrier break)[^rd140] |
 | Solenoid Draw | ~2A |
@@ -159,7 +159,8 @@ All welding completed before internals installed.
 
 [^abs-year]: Sterling 10.25/10.5 rear ABS: through 2007 the tone ring mounts to the differential carrier against the ring gear and the sensor reads it through a window in the axle housing; 2008 and later moved to a sensor at each hub with smaller rings. Vendor and service references via [Torque King](https://torqueking.com/products/560954-a560954-abs-tone-ring-for-1985-up-ford-sterling-10-25-or-10-5-rear-axles) and [DieselHub](https://www.dieselhub.com/maintenance/sterling-10.50-differential.html), accessed 2026-09-17. Confirm against the donor housing.
 [^owner-notes]: Owner build notes, 2026-09-16 — donor range, housing identification, WMS width, bolt pattern, spline counts, park brake size, pinion depth offset, and the solid spacer note. Not yet backed by an OEM or vendor citation; see Build Tasks.
-[^rd140]: ARB **RD140** — Air Locker, "Ford 10.25/10.5 Inch", 35 spline, all gear ratios; $1,399.95. [Revolution Gear listing](https://revolutiongear.com/arb-air-locker-rd140-for-ford-10-25-10-5-with-35-spline-axles-all-gear-ratios/), accessed 2026-09-16. Supersedes the RD116 (30-spline Dana 44) previously specified for the rear.
+[^rd140]: ARB **RD140** — Air Locker, "Ford 10.25/10.5 Inch", 35 spline, all gear ratios; $1,399.95 list. Ordered from ARB 2026-11-27 at $1,189 (Black Friday). [Revolution Gear listing](https://revolutiongear.com/arb-air-locker-rd140-for-ford-10-25-10-5-with-35-spline-axles-all-gear-ratios/), accessed 2026-09-16. Supersedes the RD116 (30-spline Dana 44) previously specified for the rear.
+[^rd140-fit]: Owner confirmation, 2026-11-27 — RD140 fits the Revolution F10.25-513L gear in the Sterling 10.5 housing; locker ordered on that basis.
 [^gearset]: Revolution Gear **F10.25-513L** — Ford 10.25" long-pinion 5.13 ring & pinion. Revolution: "Ford 10.25 Inch (Long Pinion) Gear sets can be used in 10.25 Inch and 10.5 Inch Ford Differentials. Master Overhaul Kit P/N 35-2046 is required to use gears in a 10.5 Inch Differential." Revolution Gear dealer listings, accessed 2026-09-16.
 [^install-kit]: Revolution **35-2046** — "Fits 1993-99 Ford 10.25 Inch and 1999-2007 10.5 Inch housing with Revolution Gear F10.25 ring and pinion. 2008-10 10.5 Inch housings require spacer for install, sold separately, part number SK F10.5-Conv." [revolutiongear.com](https://revolutiongear.com/revolution-gear-ford-10-25-master-install-kit-use-in-10-5-w-aftmkt-10-25-gear/), accessed 2026-09-16. Do not order **35-2046A**, which is the kit for a factory 10.5" gear.
 [^locker-choice]: Owner decision, 2026-09-16 — ARB RD140 over the Ford factory e-locker (BC3Z-4026-B): the air infrastructure already exists for the front locker, and the e-locker's 12V-engage / 5V-hold drive is not reproducible on a SwitchPros output.

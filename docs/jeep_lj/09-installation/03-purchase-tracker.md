@@ -2,7 +2,7 @@
 
 Components organized by estimated cost for purchase planning (Black Friday, sales, etc.).
 
-**Last Updated:** 2026-10-17
+**Last Updated:** 2026-11-27
 
 ---
 
@@ -47,6 +47,7 @@ Components organized by estimated cost for purchase planning (Black Friday, sale
 | Ford Super Duty Dana 60 front housing (2005-2010 F-350 SRW) | Ford | — | [Front Axle][front-axle] |
 | Ford Sterling 10.5 rear housing (2005-2010 F-350 SRW) | Ford | — | [Rear Axle][rear-axle] |
 | ARB RD166 Air Locker (Front) | ARB | — | 35 spline, 4.56 & up - [Front Axle][front-axle] |
+| ARB RD140 Air Locker (Rear) | ARB | $1,189 | Ordered 2026-11-27 (ARB Black Friday); 35 spline, all ratios; fit with F10.25 gear confirmed - [Rear Axle][rear-axle] |
 | American Iron ball joint delete kit | American Iron | — | [Front Axle][front-axle] |
 | Offroad Anonymous 05-16 SD60 full hydro high steer arms | Offroad Anonymous | — | Quantity per arm vs per pair {{ tbd(302) }} - [Front Axle][front-axle] |
 | Raceline RT233 Monster beadlocks | Raceline | — | 17x9.5, 8x170, -32 offset |
@@ -100,7 +101,6 @@ Parts for the Super Duty Dana 60 front and Sterling 10.5 rear. Prices unconfirme
 
 | Item | Manufacturer | Est. Price | Priority | Notes |
 | :--- | :----------- | :--------- | :------- | :---- |
-| ARB RD140 Air Locker (Rear) | ARB | ~$1,400 (vendor list) | High | 35 spline, all ratios - [Rear Axle][rear-axle] |
 | Revolution D60 reverse 5.13 ring & pinion, standard thickness | Revolution Gear | — | High | Not D60-513RT (thick) or REV-F350-513-K - [Front Axle][front-axle] |
 | Revolution D60 reverse master install kit | Revolution Gear | — | High | [Front Axle][front-axle] |
 | Revolution F10.25-513L 5.13 ring & pinion (long pinion) | Revolution Gear | — | High | Sourcing {{ tbd(297) }}; 10.25" gear run in the 10.5 housing - [Rear Axle][rear-axle] |
