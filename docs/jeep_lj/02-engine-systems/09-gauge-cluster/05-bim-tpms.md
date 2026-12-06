@@ -27,7 +27,7 @@ tags:
 
 ## Overview
 
-Wireless TPMS module displaying real-time tire pressure for all four wheels on HDX dashboard message center. Includes 4 wireless valve stem sensors.
+Wireless TPMS module displaying real-time tire pressure for all four wheels on HDX dashboard message center.
 
 **Mounting:** HDPE panel on firewall (behind dashboard)
 
@@ -39,8 +39,7 @@ Wireless TPMS module displaying real-time tire pressure for all four wheels on H
 - **Maximum Sensors:** 4 (fixed - cannot add spares)
 - **Sensor Type:** Dismount-to-install valve stem replacement
 - **Communication:** Wireless RF (sensors → BIM-22-3 receiver)
-- **Display:** Dashboard message center shows all 4 tire pressures
-- **Programming:** Sensors easily reprogrammed via Bluetooth app
+- **Programming:** Sensors reprogrammed via Bluetooth app
 - **Current Draw:** Negligible — bus-powered via the HDX BIM/IO cable (no separate feed); draw is included in the HDX system budget on PMU OUT3 (25 A output, ~12A typ). Dakota Digital publishes no per-module current for these data modules (only power modules like the BIM-RGB, 7.4A, list a figure).
 - **Compatibility:** HDX, RTX, GRFX systems (limited VFD3/VHX compatibility)
 
@@ -65,12 +64,6 @@ Wireless TPMS module displaying real-time tire pressure for all four wheels on H
 | **Power**    | HDX control box (BIM/IO cable) | BIM-22-3 power | Proprietary | Bus-powered via BIM/IO cable (no separate feed) |
 | **BIM/IO**   | HDX control box           | BIM-22-3 input    | Proprietary | Data via daisy-chain         |
 | **Sensors**  | Wireless                  | BIM-22-3 receiver | -           | No wiring - RF communication |
-
-**No External Wiring:**
-
-- Sensors communicate wirelessly with BIM-22-3 receiver module
-- BIM-22-3 powered via BIM harness from HDX control
-- Clean installation - no wiring to wheels or suspension
 
 ## Outstanding Items
 
