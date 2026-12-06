@@ -49,7 +49,6 @@ GPS-based speedometer, compass, altimeter, and clock sync module. Eliminates nee
 
 **Integrated Antenna:**
 
-- Built-in omni-directional antenna
 - Mounting: Dash top or windshield area
 
 **Optional External Antenna:**
@@ -72,8 +71,6 @@ GPS speedometer is legally required for on-road operation. Ensure antenna has cl
 
 **Antenna Routing:**
 
-- GPS-50-2 on firewall HDPE panel → antenna cable → dash top or windshield mount
-- Route cable through dash for clean installation
 - Avoid routing near high-current wires or ignition system
 
 ## Outstanding Items

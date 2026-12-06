@@ -56,18 +56,7 @@ tags:
 | **BIM/IO**     | Proprietary | HDX control box           | BIM-17-2 input         | Varies   | Data via daisy-chain       |
 | **Temp Probe** | Sensor wire | BIM-17-2                  | SEN-15-1 (grille area) | ~6-8 ft  | Through firewall Grommet 6 |
 
-**Firewall Penetration:**
-
-- Temperature probe wire from BIM-17-2 (HDPE panel, cabin side) → Grommet 6 → grille area
-- See [Firewall Ingress][firewall-ingress] for Grommet 6 routing details
-
-## Display Integration
-
-**Dashboard Message Center:**
-
-- Compass heading: 8-direction display (N, NE, E, SE, S, SW, W, NW)
-- Outside temperature: Numeric display with degree symbol
-- Low temperature warning: Configurable threshold (ice warning)
+See [Firewall Ingress][firewall-ingress] for Grommet 6 routing details.
 
 ## Compass vs. GPS-50-2 Comparison
 

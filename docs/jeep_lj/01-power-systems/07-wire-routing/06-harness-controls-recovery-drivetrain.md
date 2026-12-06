@@ -78,7 +78,6 @@ Workbench specs for the recovery and drivetrain harnesses: **H6** ARB Compressor
 - BODY PDU CB43 (10A, ~3 ft to dash) replaces the previously-planned SafetyHub ATC-1 (15A, ~13 ft from rear wheel well). The 18 AWG wire is properly sized for the ~3A trigger current; the prior 14 AWG / 15A spec was over-built and routed wastefully.
 - Switch is dual-momentary push (not a polarity-reversing rocker) — the WARN ZEON 10-S contactor handles polarity internally
 - Warn handheld remote wires in parallel at the contactor trigger terminals
-- SafetyHub ATC-1 slot freed for future use (recovery accessories etc.)
 
 ---
 
@@ -103,14 +102,13 @@ Workbench specs for the recovery and drivetrain harnesses: **H6** ARB Compressor
 - Kilduff supplies the shifter end of the harness with their shifter kit
 - TCU end uses the factory 8HP70 mechatronic connector (Turbolamik TCU 2.0 mates to this)
 
-**Protection:** Split loom through trans tunnel. The trans tunnel keeps the cable away from cabin contents and provides a clean straight run.
+**Protection:** Split loom through trans tunnel.
 
 **Notes:**
 
-- TCU is **mounted on the 8HP70 mechatronic** (the trans valve body), not in cabin or engine bay — so this is a very short pull
+- TCU is **mounted on the 8HP70 mechatronic** (the trans valve body), not in cabin or engine bay
 - No firewall penetration
-- No other H-series harnesses share this path — it's a single-purpose, self-contained run
-- Kilduff includes the wiring harness with the shifter kit — no separate fabrication required
+- No other H-series harnesses share this path
 
 See [Transmission][transmission] for shifter and TCU specs.
 
@@ -150,7 +148,6 @@ See [Transmission][transmission] for shifter and TCU specs.
 - Engine-bay endpoints need no firewall penetration; the one exception is the brake-switch input below, which originates at the cabin brake pedal switch
 - J1939 CAN tap is shared with PMU and Dakota Digital BIM-01-2 — the TCU is a third node on the same bus (just adds a splice at the existing tap point)
 - **Brake switch input to TCU (for unlock-from-Park): dedicated wire** (decided 2026-06-03). A separate 18 AWG conductor runs from the cabin brake pedal switch through the firewall (HDP24, dedicated pin) to the TCU brake input — **not** a shared tap off the PMU In 2 feed. A dedicated wire keeps the TCU and PMU brake-sense paths electrically independent (a fault or load on one cannot disturb the other) at the cost of one added HDP24 contact
-- TCU is one of three controllers tightly coupled to the engine bay: PMU24 (mounted on firewall), Dakota Digital BIM modules (on HDPE panel cabin side), and TCU (mounted on transmission). All share the J1939 CAN bus.
 
 See [Transmission][transmission] and [PMU Outputs][pmu-outputs] for related details.
 
