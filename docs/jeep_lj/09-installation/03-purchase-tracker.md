@@ -2,7 +2,7 @@
 
 Components organized by estimated cost for purchase planning (Black Friday, sales, etc.).
 
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-11-28
 
 ---
 
@@ -48,6 +48,9 @@ Components organized by estimated cost for purchase planning (Black Friday, sale
 | Ford Sterling 10.5 rear housing (2005-2010 F-350 SRW) | Ford | — | [Rear Axle][rear-axle] |
 | ARB RD166 Air Locker (Front) | ARB | — | 35 spline, 4.56 & up - [Front Axle][front-axle] |
 | ARB RD140 Air Locker (Rear) | ARB | $1,189 | Ordered 2026-11-27 (ARB Black Friday); 35 spline, all ratios; fit with F10.25 gear confirmed - [Rear Axle][rear-axle] |
+| Motobilt truss, front and rear | Motobilt | — | Ordered 2026-11-27; weld before internals - [Front Axle][front-axle], [Rear Axle][rear-axle] |
+| Motobilt differential cover, front and rear | Motobilt | — | Ordered 2026-11-27 - [Front Axle][front-axle], [Rear Axle][rear-axle] |
+| WolfBox G900 TriPro Dash Camera | WolfBox | ~$200 | Purchased 2026-11-27 - [Dash Camera][dash-camera] |
 | American Iron ball joint delete kit | American Iron | — | [Front Axle][front-axle] |
 | Offroad Anonymous 05-16 SD60 full hydro high steer arms | Offroad Anonymous | — | Quantity per arm vs per pair {{ tbd(302) }} - [Front Axle][front-axle] |
 | Raceline RT233 Monster beadlocks | Raceline | — | 17x9.5, 8x170, -32 offset |
@@ -88,7 +91,6 @@ Major components - watch for sales, consider financing options.
 | JL Audio MLC-RW LED Controller | JL Audio | ~$250 | Low | [LED Controller][led-controller] |
 | Digital Guard Dawg PBS-I Keyless Ignition Kit | Digital Guard Dawg | ~$200 (est., confirm w/ vendor) | High | ICM + 2 iTag fobs + Start Button + Programming Button + Bypass Card - [Keyless Ignition][keyless] |
 | ARB Aluminum Air Tank (171507, 1-gal 4-port) | ARB | ~$200 | Medium | [Air Compressor][air-compressor] |
-| WolfBox G900 TriPro Dash Camera | WolfBox | ~$200 | Low | [Dash Camera][dash-camera] |
 | AMOT 4261M02A027-AA Air Shutoff Valve | AMOT | ~$400-500 | High | 2.8" manual/pneumatic, NPT - [Runaway Protection][runaway-protection] |
 | DomiWorks 24004001 Transfer Case Adapter | DomiWorks (DriftHQ, US stock) | $1,005.90 | High | 8HP70 EcoDiesel → NP241 family; OR-variant + input-gear confirm pending {{ tbd(313) }} - [Transfer Case][transfer-case] |
 | 23-spline input gear (ZTNP22390 or equiv.) | Transmission parts supplier | — | High | Required by the adapter; may be satisfied by the OR's factory gear {{ tbd(313) }} - [Transfer Case][transfer-case] |
@@ -111,8 +113,6 @@ Parts for the Super Duty Dana 60 front and Sterling 10.5 rear. Prices unconfirme
 | American Iron AI-1900 trail hardware kit | American Iron | — | Medium | [Front Axle][front-axle] |
 | Riffraff RDPABS ABS block-off fitting (x2) | Riffraff Diesel | ~$50 (~$24.82 ea) | Medium | Front wheel ends, one per knuckle; sold individually - [Front Axle][front-axle] |
 | Rear ABS opening plug | — | — | Medium | Size depends on donor housing year {{ tbd(310) }} - [Rear Axle][rear-axle] |
-| Motobilt truss, front and rear | Motobilt | — | Medium | Weld before internals - [Front Axle][front-axle], [Rear Axle][rear-axle] |
-| Motobilt differential cover, front and rear | Motobilt | — | Medium | [Front Axle][front-axle], [Rear Axle][rear-axle] |
 | PowerStop Z36 Truck & Tow kit, front and rear | PowerStop | — | Medium | Match to donor axle years - [Brakes][brakes] |
 | 1350 pinion yokes, strap style (29 spline front, 31 spline rear) | — | — | Medium | Set the driveshaft axle-end series - [Front Axle][front-axle], [Rear Axle][rear-axle] |
 | Tom Woods driveshafts, pair, 1350 CV | Tom Woods | — | Low | Measure at final ride height - [Driveshafts][driveshafts] |
